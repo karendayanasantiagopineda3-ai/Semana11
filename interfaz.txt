@@ -1,0 +1,4 @@
+La interfaz tendrá un formulario para crear una causa con título, descripción y fecha.
+Habrá una vista con la lista de todas las causas disponibles.
+Cada causa tendrá un botón para apoyar y un contador de apoyos.
+La interfaz será simple para que cualquier usuario pueda participar fácilmente.

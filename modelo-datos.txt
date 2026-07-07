@@ -1,0 +1,7 @@
+Entidad: Causa
+Campos: id, titulo, descripcion, fecha, creador
+Propósito: Guardar las causas comunitarias que se publicarán en la plataforma.
+
+Entidad: Apoyo
+Campos: id, id_causa, nombre_apoyante, tipo_apoyo, fecha
+Propósito: Registrar el apoyo que cada persona brinda a una causa específica.

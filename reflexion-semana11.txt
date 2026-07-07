@@ -1,0 +1,4 @@
+Aprendí que para crear una plataforma ciudadana se necesita organizar la información con un modelo de datos.
+La autenticación es importante para proteger a los usuarios y su información.
+Diseñar la interfaz me ayudó a pensar en la experiencia del usuario.
+Estos elementos hacen que la plataforma sea segura, organizada y fácil de usar para todos.

@@ -1,0 +1,3 @@
+El login permite identificar al usuario con correo y contraseña para darle acceso a la aplicación.
+Las rutas que manejan información privada deben estar protegidas para evitar accesos no autorizados.
+No se debe exponer información sensible como contraseñas, documentos o datos bancarios.
